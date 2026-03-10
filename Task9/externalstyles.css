@@ -1,0 +1,19 @@
+.external{
+    background-color: orange;
+    color:black;
+    width: 50%;
+    padding: 20px;
+    margin: 40px;
+    border: 10px solid orangered;
+    box-shadow: 10px 10px 10px 2px grey;
+}
+#inline{
+    background-color: rgb(216, 121, 13);
+    color: darkblue;
+}
+.istyle1{
+    color:chartreuse;
+}
+.istyle2{
+    color:darkolivegreen;
+}

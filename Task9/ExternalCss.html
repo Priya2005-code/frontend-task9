@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 9</title>
+    <link rel="stylesheet" href="externalstyles.css">
+<style>
+    .internal{
+        color:silver;
+        background-color: teal;
+        width: 50%;
+        padding: 20px;
+        margin: 20px;
+        border: 10px solid midnightblue;
+        box-shadow: 10px 10px 10px 2px gray ;
+    }
+    .style1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: darkred;
+        background-color: rgb(17, 179, 170);
+    }
+    .style2{
+        color:deeppink;
+    }
+    
+</style>
+</head>
+<body>
+    <h1>CSS Styling Method</h1>
+    <section style="color: gold; background-color:darkred; width: 50%; height: auto; padding: 20px; border: 10px solid black; box-shadow: 10px 10px 10px 2px grey;">
+    <h2 style="font-family: 'Times New Roman', Times, serif; background-color:rgb(220, 20, 20); color: black;">Inline CSS</h2>
+    <p style="color: blanchedalmond; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">An inline CSS is used to apply a unique style to a single HTML element.</p>
+    <p>An inline CSS uses the style attribute of an HTML element.</p>
+    </section>
+    <section class="internal">
+    <h2 class="style1">Internal CSS</h2>
+    <p class="style2">An internal CSS is used to define a style for a single HTML page.</p>
+    <p>An internal CSS is defined in the <head> section of an HTML page, within a (style) element.</p>
+    </section>
+    <section class="external">
+    <h2 id="inline">External CSS</h2>
+    <p class="istyle1">An external style sheet is used to define the style for many HTML pages.</p>
+    <p>To use an external style sheet, add a link to it in the <head> section of each HTML page:
+    <p>The external style sheet can be written in any text editor. </p>
+    <p class="istyle2">The file must not contain any HTML code, and must be saved with a .css extension.</p>
+    </section>
+</body>
+</html>

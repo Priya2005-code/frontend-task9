@@ -1,0 +1,32 @@
+.color{
+    color: blue;
+    border: 2px solid black;
+    padding: 20px;
+    background-color: aqua;
+}
+.background{
+    background-image: url("backgroundimg.jpg");
+    padding: 20px;
+    margin: 10px;
+}
+.fonts1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+}
+.fonts2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: medium;
+}
+.fonts3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+.textstyle1{
+    font-style: italic;
+}
+.textstyle2{
+    text-decoration: underline;
+}
+.textstyle3{
+    text-decoration: double;
+}
